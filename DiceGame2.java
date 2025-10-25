@@ -189,7 +189,7 @@ public class DiceGame2 {
             numSimulations = Integer.parseInt(args[1]);
         }
         
-        DiceGame game = new DiceGame(numDice, numSimulations);
+        DiceGame2 game = new DiceGame2(numDice, numSimulations);
         game.runSimulation();
     }
 }
